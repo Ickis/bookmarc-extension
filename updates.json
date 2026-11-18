@@ -25,6 +25,10 @@
         {
           "version": "1.0.0",
           "update_link": "https://raw.githubusercontent.com/Ickis/bookmarc-extension/master/releases/firefox/35af34cb54f34b9db3f1-1.0.0.xpi"
+        },
+        {
+          "version": "1.2.0",
+          "update_link": "https://raw.githubusercontent.com/Ickis/bookmarc-extension/master/releases/firefox/35af34cb54f34b9db3f1-1.2.0.xpi"
         }
       ]
     }
